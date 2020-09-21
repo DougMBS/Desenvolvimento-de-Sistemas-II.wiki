@@ -1,1 +1,1 @@
-![](https://media.discordapp.net/attachments/755537313978777642/755905409935605770/unknown.png?width=548&height=467)
+![](https://media.discordapp.net/attachments/755537313978777642/757459122181505135/unknown.png?width=345&height=467)
